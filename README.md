@@ -95,4 +95,4 @@ I'm a Full Stack Data Scientist
 
 💬 more details loading
 
-![Logo](https://gps-patents-coordinated-ethical.trycloudflare.com/card?user=bhaveshk22)
+![Logo](https://stronger-raise-watched-appeals.trycloudflare.com/card?user=bhaveshk22)
